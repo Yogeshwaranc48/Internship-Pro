@@ -1,0 +1,6 @@
+{
+  "name": "FLORAL Admin",
+  "description": "Luxurious RESTful API User Management system in a single Express file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
